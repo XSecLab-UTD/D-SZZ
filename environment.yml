@@ -1,0 +1,11 @@
+# conda env create -f environment.yml && conda activate dszz
+# srcML is not on conda; install it separately (see README).
+name: dszz
+channels:
+  - conda-forge
+dependencies:
+  - python=3.8
+  - git>=2.23
+  - pip
+  - pip:
+      - -r requirements.txt
